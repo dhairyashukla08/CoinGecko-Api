@@ -1,0 +1,78 @@
+/* Base Layout */
+body {
+  background-color: #121212; /* Deep dark background */
+  color: #e0e0e0;
+  margin: 0;
+}
+
+.App {
+  font-family: 'Inter', -apple-system, BlinkMacSystemFont, sans-serif;
+  padding: 40px 20px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  min-height: 100vh;
+}
+
+h1 {
+  color: #ffffff;
+  margin-bottom: 30px;
+  font-weight: 600;
+  letter-spacing: -0.5px;
+}
+
+/* Table Design */
+table {
+  border-collapse: separate;
+  border-spacing: 0;
+  width: 90%;
+  max-width: 1000px;
+  background-color: #1e1e1e; /* Slightly lighter surface color */
+  border-radius: 12px;
+  overflow: hidden;
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.5);
+}
+
+th {
+  background-color: #252525;
+  color: #9e9e9e;
+  text-transform: uppercase;
+  font-size: 12px;
+  font-weight: 700;
+  letter-spacing: 1px;
+  padding: 20px 15px;
+  border-bottom: 2px solid #333;
+}
+
+td {
+  padding: 16px 15px;
+  text-align: left;
+  border-bottom: 1px solid #2a2a2a;
+  font-size: 14px;
+}
+
+/* Row Hover Interaction */
+tr:hover {
+  background-color: #2a2a2a;
+  transition: background-color 0.2s ease;
+}
+
+/* Image & Icon styling */
+img {
+  vertical-align: middle;
+  border-radius: 50%;
+}
+
+/* Specific Cell Styling */
+.price-cell {
+  font-family: 'Roboto Mono', monospace;
+  font-weight: 500;
+}
+
+.positive {
+  color: #4caf50; /* Modern Green */
+}
+
+.negative {
+  color: #ff5252; /* Modern Red */
+}
